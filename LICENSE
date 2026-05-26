@@ -1,0 +1,36 @@
+PROPRIETARY LICENSE — TEMPREON
+
+Copyright (c) 2026 Briggs Ventures, LLC (d/b/a Tempreon). All rights reserved.
+
+This repository contains public documentation, integration examples, and metadata
+for the Tempreon Model Context Protocol (MCP) server. The Tempreon product itself —
+including its source code, learning algorithms, classification system, decision
+rules, and underlying architecture — is proprietary and is not made available
+under this repository or under any open source license.
+
+PATENT PENDING
+
+Multiple patent applications covering Tempreon's architecture are pending with
+the United States Patent and Trademark Office. References to patent-pending
+features in this repository's documentation are descriptive only and do not
+constitute a license, express or implied, under any patent claim.
+
+DOCUMENTATION USE
+
+The contents of this repository's documentation files (README, /docs, /examples)
+may be referenced for the purpose of integrating with the publicly available
+Tempreon MCP server endpoint. They may not be redistributed, modified, or used
+to create derivative works that compete with Tempreon's product without prior
+written permission from Briggs Ventures, LLC.
+
+NO WARRANTY
+
+THIS REPOSITORY AND THE TEMPREON SERVICE ARE PROVIDED "AS IS" WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO
+EVENT SHALL BRIGGS VENTURES, LLC BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM USE OF THIS REPOSITORY OR THE TEMPREON SERVICE.
+
+CONTACT
+
+For licensing inquiries, partnership requests, or other matters: team@tempreon.com

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tempreon": {
+      "url": "https://api.tempreon.com/functions/v1/tempreon-mcp/mcp"
+    }
+  }
+}
