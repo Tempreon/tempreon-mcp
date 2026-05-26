@@ -19,7 +19,7 @@ Tempreon uses OAuth 2.1 with PKCE for client authentication. There is no API key
 
 ## Per-user isolation
 
-Each Tempreon account is isolated at the database level via row-level security. Access tokens scope every MCP tool call to your account's data. Your information is never shared with other users or used to train AI models.
+Each Tempreon account is isolated at the database level via row-level security. Access tokens scope every MCP tool call to your account's data. Your information is never shared with other users or used to train AI models — see the [AI Use Policy](https://tempreon.com/legal/ai-policy) for the full statement.
 
 ## Revoking access
 
@@ -27,4 +27,4 @@ Connections can be revoked at any time from the **Bridges** section of your [Tem
 
 ## Further reading
 
-For the full security and trust posture, see [tempreon.com/security](https://tempreon.com/security) and the canonical [bridges documentation](https://tempreon.com/support/docs/bridges).
+For the full security and trust posture, see [tempreon.com/security](https://tempreon.com/security), the [trust center](https://tempreon.com/trust), and the [sub-processor list](https://tempreon.com/trust/sub-processors). For the canonical Bridges documentation, see [tempreon.com/support/docs/bridges](https://tempreon.com/support/docs/bridges). For the legal framework, see [Terms of Service](https://tempreon.com/legal/terms) and [Privacy Policy](https://tempreon.com/legal/privacy).
