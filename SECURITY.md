@@ -4,7 +4,7 @@
 
 If you believe you've found a security vulnerability in Tempreon or this MCP server, please report it privately rather than opening a public GitHub issue.
 
-**Email:** security@tempreon.com (or team@tempreon.com if the security alias is unavailable)
+**Email:** admin@tempreon.com
 
 Please include:
 
