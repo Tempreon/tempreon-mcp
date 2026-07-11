@@ -44,6 +44,7 @@ For terminology specific to Tempreon (Core Imprint, Knowledge Vault, Forge Journ
 
 - **Transport.** Streamable HTTP (not stdio). No local config file or local process to manage — Tempreon is a hosted MCP server. Connect with a single URL.
 - **Endpoint.** `https://api.tempreon.com/functions/v1/tempreon-mcp/mcp`
+- **Registry.** Listed on the official [MCP Registry](https://registry.modelcontextprotocol.io) as `com.tempreon/tempreon`.
 - **Authentication.** OAuth 2.1 with PKCE. Dynamic client registration per [RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591) — no pre-registration required.
 - **Per-user isolation.** Each account is isolated at the database level via row-level security. Your data is never shared with other users or used to train AI models — see our [AI Use Policy](https://tempreon.com/legal/ai-policy) for the full statement.
 
