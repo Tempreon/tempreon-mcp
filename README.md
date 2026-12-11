@@ -4,6 +4,10 @@
 
 [tempreon.com](https://tempreon.com/?utm_source=github_readme&utm_medium=repository&utm_campaign=mcp_registry_launch) · [Documentation](https://tempreon.com/support/docs) · [Setup guides](https://tempreon.com/guides) · [Pricing](https://tempreon.com/pricing) · [About](https://tempreon.com/about)
 
+[![Mentioned in Awesome](https://awesome.re/mentioned-badge.svg)](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md)
+<a href="https://alternativeto.net/software/tempreon/about/?utm_source=badge&utm_medium=referral"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Tempreon | AlternativeTo" height="40"></a>
+<a href="https://www.saashub.com/tempreon?utm_source=badge&utm_campaign=badge&utm_content=tempreon"><img src="https://cdn-b.saashub.com/img/badges/featured-color.png" alt="Tempreon badge" height="40"></a>
+
 ---
 
 ## What Tempreon is
